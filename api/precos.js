@@ -75,7 +75,7 @@ export default async function handler(req, res) {
         pagina: PAGINAS.get(b.bairro) || null
       })) : (RETRATO.bairros || []).map(b => ({ ...b, moeda: "BRL" })),
       atualizado_em: new Date().toISOString(),
-      nota: "Preços com Nota Fiscal eletrônica inclusa. Para orçamento sem NF, consultar via WhatsApp."
+      nota: "Preços com Nota Fiscal eletrônica inclusa. Bairro sem preço próprio: vale o preço padrão da zona (precos_por_zona)."
     };
 
     return res.status(200).json(resposta);

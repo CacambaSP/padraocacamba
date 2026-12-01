@@ -910,7 +910,7 @@ async function buildPCSystem() {
     if (Array.isArray(data) && data.length > 0) {
       return data[0].prompt_base
         .replace('{BAIRRO}', 'São Paulo (home)')
-        .replace('{PRECO}', 'a partir de R$ 470');
+        .replace('{PRECO}', 'a partir de ' + /*s:min:**/'R$ 470'/*/s*/);
     }
   } catch(e) {}
   return `Você é PC, assistente da Padrão Caçamba. O cliente está na home — ainda não informou o bairro. Peça o bairro ou CEP para dar o preço correto. Seja direto.`;
