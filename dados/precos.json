@@ -1,6 +1,6 @@
 {
   "observacao": "Gerado por scripts/atualizar-precos.mjs a partir do Supabase (somente leitura). Não editar à mão.",
-  "data_da_ultima_mudanca": "2026-11-16",
+  "data_da_ultima_mudanca": "2026-12-01",
   "bairros": {
     "Água Branca": {
       "zona": "Zona Oeste",
@@ -38,6 +38,14 @@
       "zona": "Zona Sul",
       "preco_com_nf": 570
     },
+    "Campo Limpo": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Capão Redondo": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
     "Carapicuíba": {
       "zona": "Grande SP",
       "preco_com_nf": 470
@@ -45,6 +53,14 @@
     "Casa Verde": {
       "zona": "Zona Norte",
       "preco_com_nf": 570
+    },
+    "Chácara Itaim": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 570
+    },
+    "Chácara Santana": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
     },
     "Cidade Dutra": {
       "zona": "Zona Sul",
@@ -106,6 +122,94 @@
       "zona": "Zona Oeste",
       "preco_com_nf": 570
     },
+    "Jardim Amália": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Ângela": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Atlântico": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Brasília": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Casablanca": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Comercial": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim das Flores": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Figueira Grande": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Guarujá": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Ipê": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Jussara": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Letícia": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Marajoara": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Mitsutani": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim São Bento": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim São José": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim São Luís": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 570
+    },
+    "Jardim Thomaz": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Umarizal": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 570
+    },
+    "Jardim União": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Vaz de Lima": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Jardim Vergueiro": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
     "Lapa": {
       "zona": "Zona Oeste",
       "preco_com_nf": 570
@@ -122,6 +226,10 @@
       "zona": "Zona Leste",
       "preco_com_nf": 600
     },
+    "Morro do Índio": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
     "Morumbi": {
       "zona": "Zona Sul",
       "preco_com_nf": 570
@@ -133,6 +241,18 @@
     "Parelheiros": {
       "zona": "Zona Sul",
       "preco_com_nf": 600
+    },
+    "Parque Munhoz": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Parque Novo Santo Amaro": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Parque Regina": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
     },
     "Penha": {
       "zona": "Zona Leste",
@@ -150,6 +270,10 @@
       "zona": "Zona Oeste",
       "preco_com_nf": 570
     },
+    "Pirajussara": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
     "Pirituba": {
       "zona": "Zona Oeste",
       "preco_com_nf": 600
@@ -161,6 +285,10 @@
     "Santa Cecília": {
       "zona": "Zona Oeste",
       "preco_com_nf": 570
+    },
+    "Santa Júlia (Itapecerica da Serra)": {
+      "zona": "Grande SP",
+      "preco_com_nf": 650
     },
     "Santana": {
       "zona": "Zona Norte",
@@ -194,6 +322,26 @@
       "zona": "Zona Norte",
       "preco_com_nf": 570
     },
+    "Vila Andrade": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 570
+    },
+    "Vila Arriete": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Vila Calu": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Vila Dantas": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
+    "Vila das Belezas": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
     "Vila Formosa": {
       "zona": "Zona Leste",
       "preco_com_nf": 600
@@ -210,6 +358,10 @@
       "zona": "Zona Oeste",
       "preco_com_nf": 570
     },
+    "Vila Maracanã": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
+    },
     "Vila Mariana": {
       "zona": "Zona Sul",
       "preco_com_nf": 570
@@ -221,6 +373,10 @@
     "Vila Olímpia": {
       "zona": "Zona Sul",
       "preco_com_nf": 570
+    },
+    "Vila Prel": {
+      "zona": "Zona Sul",
+      "preco_com_nf": 650
     },
     "Vila Prudente": {
       "zona": "Zona Leste",

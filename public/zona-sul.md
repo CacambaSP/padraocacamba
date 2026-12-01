@@ -1,8 +1,8 @@
 ---
 title: "Caçamba Zona Sul SP | Padrão Caçamba"
-description: "Caçamba 4m³ na Zona Sul de SP: Itaim Bibi, Moema, Brooklin, Vila Mariana, Campo Belo, Saúde, Jabaquara, Santo Amaro, Cursino. Preço <!--p:faixa:Zona Sul-->R$ 570 a R$ 600<!--/p--> com NF. Entrega noturna 22h–4h."
+description: "Caçamba 4m³ na Zona Sul de SP: Itaim Bibi, Moema, Brooklin, Vila Mariana, Campo Belo, Saúde, Jabaquara, Santo Amaro, Cursino. Preço <!--p:faixa:Zona Sul-->R$ 570 a R$ 650<!--/p--> com NF. Entrega noturna 22h–4h."
 url: "https://padraocacamba.com.br/zona-sul"
-date_modified: 2026-11-16
+date_modified: 2026-12-01
 ---
 
 # Caçamba na Zona Sul de São Paulo
@@ -11,9 +11,9 @@ Locação de caçamba estacionária 4m³ em toda a Zona Sul de SP. 10 bairros co
 
 ## Preço
 
-**<!--p:faixa:Zona Sul-->R$ 570 a R$ 600<!--/p-->** com Nota Fiscal e CTR incluídos, conforme o bairro. Pagamento via PIX após a entrega.
+**<!--p:faixa:Zona Sul-->R$ 570 a R$ 650<!--/p-->** com Nota Fiscal e CTR incluídos, conforme o bairro. Pagamento via PIX após a entrega.
 
-Página atualizada em <!--d-->16/11/2026<!--/d-->.
+Página atualizada em <!--d-->01/12/2026<!--/d-->.
 
 ## Bairros atendidos na Zona Sul
 
@@ -39,7 +39,7 @@ Página atualizada em <!--d-->16/11/2026<!--/d-->.
 ## Perguntas frequentes
 
 **Qual o preço da caçamba na Zona Sul?**
-<!--p:faixa:Zona Sul-->R$ 570 a R$ 600<!--/p--> com NF e CTR incluídos, conforme o bairro.
+<!--p:faixa:Zona Sul-->R$ 570 a R$ 650<!--/p--> com NF e CTR incluídos, conforme o bairro.
 
 **A entrega é noturna?**
 A maioria dos bairros da Zona Sul tem entrega noturna 22h–4h para evitar o rodízio.

@@ -23,11 +23,13 @@
 //     <!--n:CHAVE-->570<!--/n-->        só o número
 //     <!--d-->16/11/2026<!--/d-->       data da última atualização da página
 //     <!--bloco:tabela-md-->…<!--/bloco-->    tabela completa em markdown
-//     <!--bloco:tabela-html-->…<!--/bloco-->  linhas <tr> da tabela do /precos
+//     <!--bloco:tabela-html-->…<!--/bloco-->  linhas da tabela do /precos, agrupadas por zona
+//       (com "Outros bairros da zona: a partir de R$ X" de precos_zonas)
 //     <!--bloco:bairros-links-->…<!--/bloco-->  links de todos os bairros com página (chips)
 //   JavaScript:
 //     /*n:CHAVE*/570/*/n*/              número
 //     /*s:CHAVE*/'R$ 570'/*/s*/         texto entre aspas simples
+//     /*bloco:precos-json*/{…}/*/bloco*/  bairros, zonas e páginas (usado na /api/precos)
 //   <title> e <meta>: atributo data-tpl="… {CHAVE} … {d} …"
 //     (o texto do <title> / o content do <meta> é gerado a partir dele)
 //   FAQ: se a resposta visível de uma pergunta tem marcador, a resposta da
@@ -56,7 +58,7 @@ const SO_CHECAR = process.argv.includes('--checar');
 const SAIDA_GH = process.env.GITHUB_OUTPUT;
 
 const IGNORAR = new Set(['TEMPLATE_BAIRRO.html', 'monitoring-dashboard.html', 'monitoring-dashboard-v1-backup.html']);
-const ALVOS_EXTRA = ['api/precos-zonas.js', 'public/cep-redirect.js'];
+const ALVOS_EXTRA = ['api/precos-zonas.js', 'api/precos.js', 'public/cep-redirect.js'];
 
 function falhar(msg) {
   console.error('ERRO: ' + msg);
@@ -184,29 +186,71 @@ function linhasTabela(P) {
   return [...P.bairros].map(([b, v]) => ({ b, v, z: P.zonaDoBairro.get(b) || '' }))
     .sort((x, y) => ordem(x.z) - ordem(y.z) || x.z.localeCompare(y.z, 'pt-BR') || x.b.localeCompare(y.b, 'pt-BR'));
 }
+// preço padrão da zona (precos_zonas) para "outros bairros"; em precos_bairros o Centro se chama "Zona Central"
+const ZONA_NA_TABELA_ZONAS = { 'Zona Central': 'Centro' };
+const precoZona = (P, z) => P.zonas.get(ZONA_NA_TABELA_ZONAS[z] || z);
+const outrosTexto = z => z === 'Grande SP' ? 'Outras cidades da Grande SP' : z === 'Zona Central' ? 'Outros bairros do Centro' : `Outros bairros da ${z}`;
+function gruposPorZona(P) {
+  const grupos = [];
+  for (const l of linhasTabela(P)) {
+    if (!grupos.length || grupos[grupos.length - 1].z !== l.z) grupos.push({ z: l.z, linhas: [] });
+    grupos[grupos.length - 1].linhas.push(l);
+  }
+  return grupos;
+}
 function blocoTabelaMd(P) {
   const pags = paginasPorBairro();
   const out = ['| Zona | Bairro / cidade | Preço com NF | Documento | Página |', '|---|---|---|---|---|'];
-  for (const { b, v, z } of linhasTabela(P)) {
-    const url = pags.get(b) ? `https://www.padraocacamba.com.br${pags.get(b)}` : '—';
-    out.push(`| ${NOME_ZONA[z] || z} | ${b} | ${fmtR(v)} | ${documento(z)} | ${url} |`);
+  for (const { z, linhas } of gruposPorZona(P)) {
+    for (const { b, v } of linhas) {
+      const url = pags.get(b) ? `https://www.padraocacamba.com.br${pags.get(b)}` : '—';
+      out.push(`| ${NOME_ZONA[z] || z} | ${b} | ${fmtR(v)} | ${documento(z)} | ${url} |`);
+    }
+    const pz = precoZona(P, z);
+    if (pz) out.push(`| ${NOME_ZONA[z] || z} | ${outrosTexto(z)[0].toLowerCase() + outrosTexto(z).slice(1)} | a partir de ${fmtR(pz)} | ${documento(z)} | — |`);
   }
-  if (P.zonas.has('Litoral SP')) out.push(`| Litoral SP | todas as cidades do Litoral atendidas | ${fmtR(P.zonas.get('Litoral SP'))} | NF + MTR | — |`);
+  if (P.zonas.has('Litoral SP')) out.push(`| Litoral SP | cidades do Litoral atendidas | a partir de ${fmtR(P.zonas.get('Litoral SP'))} | NF + MTR | — |`);
   return '\n' + out.join('\n') + '\n';
 }
+// Tabela do /precos: um grupo por zona (título com a faixa e o documento),
+// os bairros/cidades com preço e a linha "Outros bairros da zona: a partir de R$ X" (precos_zonas).
 function blocoTabelaHtml(P) {
   const pags = paginasPorBairro();
-  const td = 'padding:11px 8px';
+  const td = 'padding:9px 8px';
+  const cab = cor => `padding:20px 8px 8px;border-bottom:1px solid var(--border2);color:${cor};font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.5px`;
+  const outros = 'padding:9px 8px 4px;color:var(--muted);font-size:12px;font-style:italic';
   const out = [];
-  for (const { b, v, z } of linhasTabela(P)) {
-    const nome = pags.get(b) ? `<a href="${pags.get(b)}" style="color:var(--white)">${b}</a>` : b;
-    out.push(`<tr style="border-bottom:1px solid var(--border)"><td style="${td};color:var(--muted)">${NOME_ZONA[z] || z}</td><td style="${td}">${nome}</td><td style="${td};text-align:right;color:var(--green);font-weight:700">${fmtR(v)}</td><td style="${td};color:var(--mid)">${documento(z)}</td></tr>`);
+  const titulo = (z, cor, faixa, doc) => `<tr><th scope="rowgroup" colspan="2" style="text-align:left;${cab(cor)}">${z} <span style="color:var(--mid);font-weight:400;text-transform:none;letter-spacing:0">· ${faixa} · ${doc}</span></th></tr>`;
+  for (const { z, linhas } of gruposPorZona(P)) {
+    const vs = linhas.map(l => l.v), mn = Math.min(...vs), mx = Math.max(...vs);
+    out.push(titulo(NOME_ZONA[z] || z, COR_ZONA[z] || '#888', mn === mx ? fmtR(mn) : `${fmtR(mn)} a ${fmtR(mx)}`, documento(z)));
+    for (const { b, v } of linhas) {
+      const nome = pags.get(b) ? `<a href="${pags.get(b)}" style="color:var(--white)">${b}</a>` : b;
+      out.push(`<tr style="border-bottom:1px solid var(--border)"><td style="${td}">${nome}</td><td style="${td};text-align:right;color:var(--green);font-weight:700;white-space:nowrap">${fmtR(v)}</td></tr>`);
+    }
+    const pz = precoZona(P, z);
+    if (pz) out.push(`<tr><td colspan="2" style="${outros}">${outrosTexto(z)}: a partir de ${fmtR(pz)}</td></tr>`);
+  }
+  if (P.zonas.has('Litoral SP')) {
+    const v = P.zonas.get('Litoral SP');
+    out.push(titulo('Litoral SP', COR_ZONA['Litoral SP'], 'a partir de ' + fmtR(v), 'NF + MTR'));
+    out.push(`<tr><td colspan="2" style="${outros}">Cidades do Litoral atendidas: a partir de ${fmtR(v)}</td></tr>`);
   }
   return '\n' + out.join('\n') + '\n';
 }
 
+// Dados de preço e página para a /api/precos (resposta de reserva e link de página só para quem tem página)
+function blocoPrecosJson(P) {
+  const pags = paginasPorBairro();
+  const d = {
+    bairros: linhasTabela(P).map(({ b, v, z }) => ({ bairro: b, zona: z, preco_com_nf: v, pagina: pags.get(b) ? `https://www.padraocacamba.com.br${pags.get(b)}` : null })),
+    zonas: [...P.zonas].sort((a, b) => a[0].localeCompare(b[0], 'pt-BR')).map(([zona, preco_padrao]) => ({ zona, preco_padrao })),
+  };
+  return JSON.stringify(d);
+}
+
 // Lista de links de bairro (chips) — usada na /cacamba-de-entulho
-const COR_ZONA = { 'Grande SP': '#34d399', 'Zona Sul': '#00FF7F', 'Zona Oeste': '#60a5fa', 'Zona Norte': '#a78bfa', 'Zona Central': '#fbbf24', 'Zona Leste': '#fb923c' };
+const COR_ZONA = { 'Litoral SP': '#22d3ee', 'Grande SP': '#34d399', 'Zona Sul': '#00FF7F', 'Zona Oeste': '#60a5fa', 'Zona Norte': '#a78bfa', 'Zona Central': '#fbbf24', 'Zona Leste': '#fb923c' };
 function blocoBairrosLinks(P) {
   const pags = paginasPorBairro();
   const out = [];
@@ -234,6 +278,7 @@ function renderizar(conteudo, R, P, data, nomeArq) {
   s = s.replace(/<!--bloco:tabela-md-->[\s\S]*?<!--\/bloco-->/g, () => `<!--bloco:tabela-md-->${blocoTabelaMd(P)}<!--/bloco-->`);
   s = s.replace(/<!--bloco:tabela-html-->[\s\S]*?<!--\/bloco-->/g, () => `<!--bloco:tabela-html-->${blocoTabelaHtml(P)}<!--/bloco-->`);
   s = s.replace(/<!--bloco:bairros-links-->[\s\S]*?<!--\/bloco-->/g, () => `<!--bloco:bairros-links-->${blocoBairrosLinks(P)}<!--/bloco-->`);
+  s = s.replace(/\/\*bloco:precos-json\*\/[\s\S]*?\/\*\/bloco\*\//g, () => `/*bloco:precos-json*/${blocoPrecosJson(P)}/*/bloco*/`);
   s = s.replace(/<!--d-->[\s\S]*?<!--\/d-->/g, `<!--d-->${data.br}<!--/d-->`);
 
   // <title data-tpl="…">…</title>
@@ -314,7 +359,7 @@ let comMarcador = 0;
 
 for (const arq of listarAlvos()) {
   const atual = fs.readFileSync(arq, 'utf8');
-  if (!/<!--[pnd]:?|\/\*[ns]:|data-tpl="|<!--bloco:/.test(atual)) continue;
+  if (!/<!--[pnd]:?|\/\*[ns]:|\/\*bloco:|data-tpl="|<!--bloco:/.test(atual)) continue;
   comMarcador++;
   const rel = path.relative(RAIZ, arq);
   const dm = atual.match(/<!--d-->(\d{2})\/(\d{2})\/(\d{4})<!--\/d-->/);

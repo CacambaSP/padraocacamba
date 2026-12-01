@@ -1,8 +1,8 @@
 ---
-title: "Caçamba de Entulho em São Paulo — <!--p:faixa:*-->R$ 470 a R$ 600<!--/p--> com NF"
-description: "Caçamba de entulho 4m³ em São Paulo e Grande SP: <!--p:faixa:*-->R$ 470 a R$ 600<!--/p--> com nota fiscal e CTR/MTR. PIX só após a entrega. Veja o preço do seu bairro."
+title: "Caçamba de Entulho em São Paulo — <!--p:faixa:*-->R$ 470 a R$ 650<!--/p--> com NF"
+description: "Caçamba de entulho 4m³ em São Paulo e Grande SP: <!--p:faixa:*-->R$ 470 a R$ 650<!--/p--> com nota fiscal e CTR/MTR. PIX só após a entrega. Veja o preço do seu bairro."
 url: "https://padraocacamba.com.br/cacamba-de-entulho"
-date_modified: 2026-11-23
+date_modified: 2026-12-01
 ---
 
 # Caçamba de Entulho em São Paulo
@@ -15,11 +15,11 @@ Por lei, a permanência máxima em via pública é de 3 dias. O pagamento é sem
 
 ## Preço
 
-O valor de uma caçamba de entulho 4m³ com Nota Fiscal varia por bairro e cidade: **<!--p:faixa:*-->R$ 470 a R$ 600<!--/p-->**.
+O valor de uma caçamba de entulho 4m³ com Nota Fiscal varia por bairro e cidade: **<!--p:faixa:*-->R$ 470 a R$ 650<!--/p-->**.
 
 - Osasco e Carapicuíba: <!--p:faixa:Osasco+Carapicuíba-->R$ 470<!--/p-->
-- Grande SP (todas as cidades atendidas): <!--p:faixa:Grande SP-->R$ 470 a R$ 600<!--/p-->
-- São Paulo capital: <!--p:faixa:Zona Sul+Zona Oeste+Zona Norte+Zona Leste+Zona Central-->R$ 570 a R$ 600<!--/p-->
+- Grande SP (todas as cidades atendidas): <!--p:faixa:Grande SP-->R$ 470 a R$ 650<!--/p-->
+- São Paulo capital: <!--p:faixa:Zona Sul+Zona Oeste+Zona Norte+Zona Leste+Zona Central-->R$ 570 a R$ 650<!--/p-->
 - Zona Leste: <!--p:faixa:Zona Leste-->R$ 600<!--/p-->
 
 O preço é por caçamba, não por dia, e já inclui entrega, retirada, Nota Fiscal e CTR (capital) ou MTR (demais cidades).
@@ -28,7 +28,7 @@ Preço por região: Zona Sul https://www.padraocacamba.com.br/zona-sul · Zona O
 
 Preço exato de cada bairro e cidade: https://www.padraocacamba.com.br/precos
 
-Página atualizada em <!--d-->23/11/2026<!--/d-->.
+Página atualizada em <!--d-->01/12/2026<!--/d-->.
 
 ## O que está incluso
 
@@ -55,7 +55,7 @@ Lixo doméstico, líquidos, pneus, eletrônicos, resíduos tóxicos.
 ## Perguntas frequentes
 
 **Quanto custa uma caçamba de entulho?**
-<!--p:faixa:*-->R$ 470 a R$ 600<!--/p--> com Nota Fiscal, dependendo da distância até o aterro credenciado. Na Grande SP fica em <!--p:faixa:Grande SP-->R$ 470 a R$ 600<!--/p-->; na capital, em <!--p:faixa:Zona Sul+Zona Oeste+Zona Norte+Zona Leste+Zona Central-->R$ 570 a R$ 600<!--/p-->.
+<!--p:faixa:*-->R$ 470 a R$ 650<!--/p--> com Nota Fiscal, dependendo da distância até o aterro credenciado. Na Grande SP fica em <!--p:faixa:Grande SP-->R$ 470 a R$ 650<!--/p-->; na capital, em <!--p:faixa:Zona Sul+Zona Oeste+Zona Norte+Zona Leste+Zona Central-->R$ 570 a R$ 650<!--/p-->.
 
 **O que é uma caçamba de entulho?**
 É uma caixa metálica estacionária usada para coletar resíduo de obra ou reforma — concreto, cerâmica, gesso, madeira. Fica no local até encher ou até o prazo combinado, depois é recolhida e o material vai para um aterro licenciado.
