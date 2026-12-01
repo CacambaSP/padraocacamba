@@ -1,6 +1,6 @@
 # DOCUMENTO MESTRE — PADRÃO CAÇAMBA
 **Versão:** 5.0 — documento único para migração de conta do Claude
-**Data:** 09/11/2026 (fechado em 16/11/2026 — Clarity ficou pendente porque a sessão do Clarity estava expirada) · **Última atualização:** 23/11/2026 — Doug decidiu "trabalhamos só com 4m³" (seções 1 e 10); plano do Clarity aplicado nos artigos de tamanho, CTR e guia (commit `7a2c230`, seção 9); "OU 5m³" e "95%" sem fonte retirados dos artigos (commit `59fb7a7`, seção 7); busca por IA registrada — Clarity, Modo IA, ficha de Itupeva que não é do Doug (seção 9); medidas de fabricante e peso ~2 toneladas no site (commit `1643c3c`, seções 2 e 9); Clarity levantado (seção 9: artigos, Ads, citações de IA); item 5 aplicado e ponto de partida de medição registrado; antes, em 16/11 — pendências 1, 2, 3, 4, 7, 10, 11, 12, 13, 15, 23, 24 e 25 feitas; rotina automática de preços no ar; Litoral R$ 590; RLS nas tabelas de coordenadas (seções 2, 3, 11 e 13)
+**Data:** 09/11/2026 (fechado em 16/11/2026 — Clarity ficou pendente porque a sessão do Clarity estava expirada) · **Última atualização:** 01/12/2026 — preços de 01/12 publicados: 96 bairros, /precos por zona com "Outros bairros", home e /api/precos corrigidas, preço do PC com marcador (commits `678398c` e `5e53892`, seções 2, 3, 11 e 13); antes, em 23/11/2026 — Doug decidiu "trabalhamos só com 4m³" (seções 1 e 10); plano do Clarity aplicado nos artigos de tamanho, CTR e guia (commit `7a2c230`, seção 9); "OU 5m³" e "95%" sem fonte retirados dos artigos (commit `59fb7a7`, seção 7); busca por IA registrada — Clarity, Modo IA, ficha de Itupeva que não é do Doug (seção 9); medidas de fabricante e peso ~2 toneladas no site (commit `1643c3c`, seções 2 e 9); Clarity levantado (seção 9: artigos, Ads, citações de IA); item 5 aplicado e ponto de partida de medição registrado; antes, em 16/11 — pendências 1, 2, 3, 4, 7, 10, 11, 12, 13, 15, 23, 24 e 25 feitas; rotina automática de preços no ar; Litoral R$ 590; RLS nas tabelas de coordenadas (seções 2, 3, 11 e 13)
 **Domínio:** padraocacamba.com.br
 **Substitui tudo:** DOC MESTRE V4.1 (instruções do projeto "DOC MESTRE V4.1 Padrão Caçambas"), os 12 arquivos e a memória do projeto "SITE PADRÃO CAÇAMBA", `MASTER_CONTEXT_PADRAO_CACAMBA.md`, `CONTEXTO_MESTRE_PADRAO_CACAMBA_v2.docx`, os dois `CONTEXTO_NOVO_CHAT_*`, `PROMPT_BLOG_PADRAO_CACAMBA.md` e a pasta `claude/` (análise GSC + propostas/diffs de título-meta). Tudo que importava desses arquivos está aqui dentro.
 
@@ -79,22 +79,24 @@ SP Capital (todas as zonas) + Grande SP (ABC, Guarulhos, Osasco, Barueri, Alphav
 | Medidas da caçamba 4m³ | Cerca de 2,41 a 2,60m de comprimento, 1,76 a 1,93m de largura, 1,20m de altura — varia por fabricante (Contelurb e IW8; Doug: "as duas estão certas") |
 
 ### Preços REAIS (Supabase — desde 16/11/2026 escritos no site automaticamente, ver "Rotina de preços" na seção 3)
-A tabela `precos_bairros` tem os 57 bairros/cidades com página. Preço do site = preço de **cliente com NF** (`precos_bairros.preco_com_nf` / `precos_zonas.preco_padrao`) — nunca o custo de fornecedor do CRM. Cada página tem o preço escrito no HTML (marcado) e ainda busca o Supabase no navegador.
+A tabela `precos_bairros` tem **96 bairros/cidades ativos (01/12/2026)** — 57 com página própria e 39 atendidos sem página (38 da Zona Sul — Campo Limpo, Capão Redondo, Jardim Ângela etc. — e Santa Júlia, Itapecerica da Serra). Decisão do Doug: **não criar página para os bairros novos** (evita canibalização); eles aparecem na tabela do `/precos`, no `llms-full.txt` e na `/api/precos`. Preço do site = preço de **cliente com NF** (`precos_bairros.preco_com_nf` / `precos_zonas.preco_padrao`) — nunca o custo de fornecedor do CRM. Cada página tem o preço escrito no HTML (marcado) e ainda busca o Supabase no navegador.
 
 | Região | Preço com NF | Páginas |
 |---|---|---|
 | Osasco, Carapicuíba | R$ 470 | osasco, carapicuiba |
-| Barueri | **R$ 530** | barueri |
+| Barueri | R$ 530 | barueri |
 | São Bernardo, Cotia | R$ 570 | sao-bernardo, cotia |
-| Santo André, Guarulhos | **R$ 600** | santo-andre, guarulhos |
-| Zona Sul (maioria) | R$ 570 | brooklin, campo-belo, cursino, ipiranga, itaim-bibi, jabaquara, moema, morumbi, santo-amaro, saude, vila-mariana, vila-olimpia |
-| Zona Sul extremo | **R$ 600** | cidade-dutra, grajau, parelheiros |
+| Santo André, Guarulhos | R$ 600 | santo-andre, guarulhos |
+| Santa Júlia (Itapecerica da Serra) | R$ 650 | — (sem página) |
+| Zona Sul — 16 bairros | R$ 570 | brooklin, campo-belo, cursino, ipiranga, itaim-bibi, jabaquara, moema, morumbi, santo-amaro, saude, vila-mariana, vila-olimpia · sem página: Chácara Itaim, Jardim São Luís, Jardim Umarizal, Vila Andrade |
+| Zona Sul — extremo | R$ 600 | cidade-dutra, grajau, parelheiros |
+| Zona Sul — 34 bairros (Campo Limpo, Capão Redondo, Jardim Ângela etc.) | **R$ 650** (desde 01/12/2026) | — (sem página) |
 | Zona Oeste (maioria) | R$ 570 | 14 bairros |
 | Perus, Pirituba | R$ 600 | perus, pirituba |
 | Zona Norte | R$ 570 | 4 bairros |
 | Centro | R$ 570 | bela-vista, consolacao, liberdade, republica |
 | Zona Leste | R$ 600 | 11 bairros |
-| Litoral SP | **R$ 590 — preço único para todo o Litoral** (decisão do Doug em 16/11/2026: maior preço de cliente do Litoral; antes era R$ 350) | — (sem página de bairro; aparece nas tabelas de preço) |
+| Litoral SP | **a partir de R$ 590** (01/12/2026: Doug vai revisar cidade por cidade — não detalhar por cidade até lá) | — (sem página; aparece nas tabelas de preço) |
 
 **`precos_zonas` (preço quando o bairro não tem preço próprio):** Centro 570 · **Grande SP 570** · Litoral SP **590** (desde 16/11/2026) · Zona Leste 600 · Zona Norte 570 · Zona Oeste 570 · Zona Sul 570.
 
@@ -160,6 +162,8 @@ Clonar para **ler** não precisa de nada (repo público). O ambiente do Claude n
 - **Onde roda:** GitHub Actions do repo — `.github/workflows/precos.yml` ("Preços do Supabase → site"). Todo dia às 6h de Brasília (cron `0 9 * * *` UTC), a cada push na `main` e manualmente (Actions → Run workflow; tem a caixa "Teste: simular Supabase fora do ar").
 - **O que faz:** `scripts/atualizar-precos.mjs` lê `precos_bairros` e `precos_zonas` por GET com a chave pública (a mesma do navegador — nenhuma chave nova, nada na Vercel), valida (resposta OK, tabelas não vazias, preço > 0, todo bairro/zona citado no site existe e está ativo) e reescreve **só os trechos marcados**. Só faz commit se algum preço mudou; o commit (autor `rotina-de-precos[bot]`) dispara o deploy normal da Vercel. Se a leitura falhar ou algo vier estranho: termina com erro **sem alterar nada**, a execução fica vermelha e o GitHub manda e-mail. Se houver mais de uma linha do mesmo bairro, vale a mais recente.
 - **Data:** "Página atualizada em DD/MM/AAAA" (e o `dateModified` do schema / `date_modified` do .md) só muda nas páginas cujo preço mudou, com a data do dia da mudança (Brasília).
+- **Tabela do `/precos` (desde 01/12/2026):** agrupada por zona — título com faixa e documento (CTR capital / MTR demais), os bairros e a linha "Outros bairros da zona: a partir de R$ X" com `precos_zonas` (Centro = "Zona Central" em `precos_bairros`); Litoral "a partir de". Cartões de zona do `/precos` com `faixa:` e pílulas só de bairros com página (bloco `bairros-links`) — o JS não reescreve mais nada nessa página. Bloco novo `/*bloco:precos-json*/` na `/api/precos`: retrato dos preços + página de cada bairro (link só para quem tem página; reserva se o Supabase falhar).
+- **`bairros_paginas`** (Supabase) só dá nome, URL e referência ao carrossel da home — o preço do carrossel vem de `precos_bairros` (até 01/12 vinha de `bairros_paginas`, que mostrava Barueri e Pirituba a R$ 570). Essa tabela não tem Parelheiros.
 - **Marcadores** (nunca apagar; para preço novo, usar o mesmo formato): `<!--p:CHAVE-->R$ 570<!--/p-->` (texto), `<!--n:CHAVE-->570<!--/n-->` (número), `<!--d-->16/11/2026<!--/d-->` (data), `<!--bloco:tabela-md-->`/`<!--bloco:tabela-html-->` (tabela completa gerada), `<!--bloco:bairros-links-->` (links de todos os bairros com preço, usado na /cacamba-de-entulho), em JS `/*n:CHAVE*/570/*/n*/` e `/*s:CHAVE*/'R$ 570'/*/s*/`, em `<title>`/`<meta>` o atributo `data-tpl="… {CHAVE} …"`. FAQ visível com marcador → a mesma pergunta no schema FAQPage é reescrita junto. **Chaves:** `b:Bairro` (nome exato do Supabase), `z:Zona` (precos_zonas), `min:`/`max:`/`faixa:` + grupo (`*`, uma zona, ou lista "Zona Sul+Zona Norte" / "Osasco+Carapicuíba"; `faixa` vira "R$ X" se todos iguais).
 - **Página/bairro novo:** o bairro precisa existir em `precos_bairros` com o mesmo nome **antes** de publicar a página — senão a rotina para (fail-safe) até corrigir. O `TEMPLATE_BAIRRO.html` já vem com os marcadores.
 - **Não parar em 60 dias:** a rotina reativa a própria agenda pela API todo dia e, se o repo ficar 50 dias sem commit, grava `dados/rotina-ativa.txt` (commit pequeno). `dados/precos.json` guarda o último snapshot de preços (só muda quando um preço muda).
@@ -480,7 +484,7 @@ Leitura: no celular, quem não sai logo para no meio do artigo — só 3 de 8 (t
 13. ~~Atualizar `llms-full.txt` (Parelheiros, preços, data)~~ — **✅ 16/11/2026**.
 14. Escrever o artigo de **condomínio / horário de obra** (validado).
 15. ~~Frase "vários tamanhos" → "trabalhamos só com 4m³"~~ — **✅ 16/11/2026** em `/precos`, `/cacamba-de-entulho` (.html e .md) e `llms-full.txt` (onde também saiu "múltiplos tamanhos" das listas de sinais de golpe).
-22. **Preço fixo no código do PC** (não alterado — depende de autorização): o texto de reserva do PC nas 5 páginas de Osasco, Carapicuíba, Barueri, Cotia e Guarulhos (frase "Você é PC da Padrão Caçamba. Cliente em … Preço R$ X com NF e MTR") e o `.replace('{PRECO}', 'a partir de R$ 470')` da home. Hoje batem com o Supabase, mas não acompanham a rotina se o preço mudar.
+22. ~~**Preço fixo no código do PC**~~ — **✅ 01/12/2026** (autorizado pelo Doug, commit `5e53892`): o texto de reserva do PC em Osasco, Carapicuíba, Barueri, Cotia e Guarulhos e o `{PRECO}` da home usam marcador `/*s:…*/` — acompanham a rotina. Teste com preços falsos: nenhum preço escrito à mão sobrou no site (fora `/locar`, que o Doug mandou deixar como está — tem preço sem NF no código).
 23. ~~`.md` das cidades da Grande SP com MTR~~ — **✅ 16/11/2026** (Osasco, Carapicuíba, Barueri, Cotia, Guarulhos, Santo André, São Bernardo).
 24. ~~Schema fantasma "Qual é o preço médio…" (guia) e "Preço de R$ 200-300 é real?" (5 mentiras)~~ — **✅ 16/11/2026**: as duas respostas são verdadeiras e úteis, viraram FAQ visível com preço marcado (a rotina mantém o schema igual).
 25. ~~Schema fantasma restante nos artigos guia e 5 mentiras~~ — **✅ 16/11/2026** (commit `4d724af`): o schema FAQPage de cada artigo agora tem exatamente as perguntas e respostas da página (guia 10, 5 mentiras 7), conferido no ar. **Entraram (visíveis):** guia — "O que diferencia empresa segura de golpe?", "Caçamba pode ficar na zona azul?" (resposta reescrita pela regra real: retirada se a CET notificar, sem reembolso, preço por caçamba), "Como é o pagamento?"; 5 mentiras — "'Entregamos em 2 horas' é possível?" (reescrita pelos dados reais: até 6 caçambas por rota, até 24h; saiu o "rotas de 4 a 8 locais", que não tinha fonte), "Como verificar CNPJ de uma empresa?" (endereço antigo não era o oficial; agora aponta o serviço "Emissão de Comprovante de Inscrição e de Situação Cadastral" da Receita). **Saíram do schema:** "Preciso de autorização da prefeitura para deixar caçamba na rua?" (não confirmado em fonte oficial), "Quanto tempo leva pra entregar a caçamba?" (repete "Qual é o prazo mínimo pra entregar?"), "Se a empresa não emite nota fiscal, é golpe?" (repete "Intermediador é sempre golpe?").
@@ -514,6 +518,8 @@ Leitura: no celular, quem não sai logo para no meio do artigo — só 3 de 8 (t
 ---
 
 ## 13. HISTÓRICO (para contexto — essas conversas não vão para a conta nova)
+
+- **01/12/2026** — CRM incluiu 39 bairros (10h50 e 11h01, depois da rotina das 6h); Supabase conferido (96 ativos, bate com a conferência do Doug). Commits `678398c` e `5e53892`: /precos agrupada por zona com "Outros bairros" (prévia aprovada), cartões de zona corrigidos (mostravam "Grande SP a partir de R$ 570"), 39 links 404 nas pílulas do /precos removidos, carrossel da home com preço de `precos_bairros`, `/api/precos` com página só para bairro com página e sem a frase de orçamento sem NF, faixa R$ 470–650 em 15 arquivos, `llms-full.txt` com 96 bairros e data 01/12. Nenhuma das 57 páginas de bairro mudou de preço. Conferido no ar no celular (375px). Rotina rodou verde depois.
 
 - **abr–mai/2026** — Master Context v3, contextos de novo chat, primeiras imagens Firefly (fundo preto, letras brancas entalhadas)
 - **jun/2026** — Prompt do blog v1.0; dashboard de monitoramento com dados do Clarity (22/06)
