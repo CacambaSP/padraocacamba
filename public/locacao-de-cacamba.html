@@ -261,11 +261,13 @@ footer{background:#030303;padding:24px 20px;border-top:1px solid var(--border)}
   .wa-fixed{bottom:32px;right:32px;width:62px;height:62px}
 }
 </style>
+<style id="wpp-visivel">.nav-wpp{margin-left:auto;margin-right:10px;color:#25D366;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap;font-family:'DM Sans',sans-serif}.wpp-rodape{margin-top:10px;text-align:center}.wpp-rodape a{color:#25D366;font-weight:600;text-decoration:none;font-size:13px}@media(max-width:480px){nav .nav-text,nav .nav-logo{display:none}.nav-wpp{margin-left:0}}</style>
 </head>
 <body>
 
 <nav>
   <div class="nav-text">PADRÃO CAÇAMBA · LOCAÇÃO SP</div>
+  <a class="nav-wpp" href="https://wa.me/551142378757" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp (11) 4237-8757">WhatsApp (11) 4237-8757</a>
   <button class="nav-pc-btn" onclick="focarPC()">Falar com PC</button>
 </nav>
 
@@ -339,10 +341,48 @@ footer{background:#030303;padding:24px 20px;border-top:1px solid var(--border)}
   <div class="zonas-title">Preço por<br>zona</div>
   <p class="zonas-sub">O principal fator é a distância até o aterro credenciado. Confirme o preço exato do seu bairro com o PC.</p>
   <div id="zonas-list">
-    <div class="zona-item">
-      <div class="zona-item-accent" style="background:#333"></div>
-      <div class="zona-item-body"><div class="zona-item-info"><h3 style="color:#333">Carregando...</h3></div></div>
-    </div>
+    <a href="/zona-sul" class="zona-item" style="display:block;text-decoration:none;color:inherit" aria-label="Ver bairros e preços de Zona Sul">
+      <div class="zona-item-accent" style="background:#00FF7F"></div>
+      <div class="zona-item-body">
+        <div class="zona-item-info"><h3>Zona Sul</h3><p>Itaim Bibi · Moema · Santo Amaro · Campo Limpo...</p></div>
+        <div class="zona-item-preco"><div class="zona-item-faixa" style="color:#00FF7F;white-space:nowrap;font-size:19px"><!--p:faixa:Zona Sul-->R$ 570 a R$ 650<!--/p--></div><div class="zona-item-label">com NF <span style="color:#00FF7F">→</span></div></div>
+      </div>
+    </a>
+    <a href="/zona-oeste" class="zona-item" style="display:block;text-decoration:none;color:inherit" aria-label="Ver bairros e preços de Zona Oeste">
+      <div class="zona-item-accent" style="background:#60a5fa"></div>
+      <div class="zona-item-body">
+        <div class="zona-item-info"><h3>Zona Oeste</h3><p>Pinheiros · Vila Madalena · Perdizes · Lapa...</p></div>
+        <div class="zona-item-preco"><div class="zona-item-faixa" style="color:#60a5fa;white-space:nowrap;font-size:19px"><!--p:faixa:Zona Oeste-->R$ 570 a R$ 600<!--/p--></div><div class="zona-item-label">com NF <span style="color:#60a5fa">→</span></div></div>
+      </div>
+    </a>
+    <a href="/zona-norte" class="zona-item" style="display:block;text-decoration:none;color:inherit" aria-label="Ver bairros e preços de Zona Norte">
+      <div class="zona-item-accent" style="background:#a78bfa"></div>
+      <div class="zona-item-body">
+        <div class="zona-item-info"><h3>Zona Norte</h3><p>Santana · Tucuruvi · Vila Guilherme · Casa Verde</p></div>
+        <div class="zona-item-preco"><div class="zona-item-faixa" style="color:#a78bfa;white-space:nowrap;font-size:19px"><!--p:faixa:Zona Norte-->R$ 570<!--/p--></div><div class="zona-item-label">com NF <span style="color:#a78bfa">→</span></div></div>
+      </div>
+    </a>
+    <a href="/centro-sp" class="zona-item" style="display:block;text-decoration:none;color:inherit" aria-label="Ver bairros e preços de Centro">
+      <div class="zona-item-accent" style="background:#fbbf24"></div>
+      <div class="zona-item-body">
+        <div class="zona-item-info"><h3>Centro</h3><p>Liberdade · República · Consolação · Bela Vista</p></div>
+        <div class="zona-item-preco"><div class="zona-item-faixa" style="color:#fbbf24;white-space:nowrap;font-size:19px"><!--p:faixa:Zona Central-->R$ 570<!--/p--></div><div class="zona-item-label">com NF <span style="color:#fbbf24">→</span></div></div>
+      </div>
+    </a>
+    <a href="/zona-leste" class="zona-item" style="display:block;text-decoration:none;color:inherit" aria-label="Ver bairros e preços de Zona Leste">
+      <div class="zona-item-accent" style="background:#fb923c"></div>
+      <div class="zona-item-body">
+        <div class="zona-item-info"><h3>Zona Leste</h3><p>Tatuapé · Penha · Mooca · Vila Formosa...</p></div>
+        <div class="zona-item-preco"><div class="zona-item-faixa" style="color:#fb923c;white-space:nowrap;font-size:19px"><!--p:faixa:Zona Leste-->R$ 600<!--/p--></div><div class="zona-item-label">com NF <span style="color:#fb923c">→</span></div></div>
+      </div>
+    </a>
+    <a href="/grande-sp" class="zona-item" style="display:block;text-decoration:none;color:inherit" aria-label="Ver bairros e preços de Grande SP">
+      <div class="zona-item-accent" style="background:#E8A020"></div>
+      <div class="zona-item-body">
+        <div class="zona-item-info"><h3>Grande SP</h3><p>Osasco · Barueri · Guarulhos · Santo André...</p></div>
+        <div class="zona-item-preco"><div class="zona-item-faixa" style="color:#E8A020;white-space:nowrap;font-size:19px"><!--p:faixa:Grande SP-->R$ 470 a R$ 650<!--/p--></div><div class="zona-item-label">com NF <span style="color:#E8A020">→</span></div></div>
+      </div>
+    </a>
   </div>
 </div>
 
@@ -498,6 +538,7 @@ footer{background:#030303;padding:24px 20px;border-top:1px solid var(--border)}
     Rua Juan Vicente, 482 · Bandeiras · Osasco/SP<br>
     padraocacamba.com.br · Desde 2004
   </div>
+<div class="wpp-rodape"><a href="https://wa.me/551142378757" target="_blank" rel="noopener">WhatsApp (11) 4237-8757</a></div>
 </footer>
 
 <button onclick="focarPC()" class="wa-fixed" aria-label="Falar com PC">
@@ -524,12 +565,11 @@ async function carregarDados() {
   try {
     const res = await fetch('/api/precos');
     const data = await res.json();
-    if (Array.isArray(data.precos_por_zona)) renderZonas(data.precos_por_zona);
+    // preços por zona agora vêm escritos no HTML (atualizados pelo scripts/atualizar-precos.mjs)
     if (Array.isArray(data.precos_por_bairro) && data.precos_por_bairro.length) {
       renderBairros(data.precos_por_bairro);
     }
   } catch(e) {
-    document.getElementById('zonas-list').innerHTML = '<p style="color:#333;padding:12px;font-size:12px;font-family:var(--mono)">// erro ao carregar</p>';
   }
 }
 
