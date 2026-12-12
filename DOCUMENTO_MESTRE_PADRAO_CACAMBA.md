@@ -446,6 +446,8 @@ Leitura: no celular, quem não sai logo para no meio do artigo — só 3 de 8 (t
 
 ## 10. DECISÕES TOMADAS (não reabrir sem o Doug pedir)
 
+- 12/12/2026 (branch `ajustes-seo-12-12`, aguardando o sim do Doug): preço por zona escrito no HTML de /aluguel-de-cacamba e /locacao-de-cacamba, com os marcadores `<!--p:faixa:...-->` (o JS não monta mais essa lista); link de WhatsApp (11) 4237-8757 visível no topo e no rodapé de todas as páginas (`.nav-wpp` e `.wpp-rodape`, também no TEMPLATE_BAIRRO). Não remover.
+
 | # | Decisão |
 |---|---|
 | 1 | Foco: site + IA (GEO/AEO/LLMO) + mobile — sem app/backend complexo agora |
