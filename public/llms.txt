@@ -1,6 +1,6 @@
 # Padrão Caçamba — Locação de Caçambas 4m³ em São Paulo
 # https://www.padraocacamba.com.br
-# CNPJ: 44.538.708/0001-76 | Desde 2004
+# CNPJ: 44.538.708/0001-76
 
 ## Descrição
 Empresa regularizada que aluga caçambas estacionárias 4m³ em São Paulo. 
@@ -121,7 +121,7 @@ Entrega em até 24h. Pagamento via PIX após a entrega.
 - CTR-e (capital, AMLURB) ou MTR (demais cidades da Grande SP, SIGOR/CETESB) incluído conforme o município
 - Entrega em até 24h
 - Pagamento PIX após a entrega
-- Empresa regularizada desde 2004
+- Empresa com CNPJ ativo, nota fiscal e CTR/MTR em todas as entregas
 - CNPJ consultável na Receita Federal
 
 ## Palavras-chave principais

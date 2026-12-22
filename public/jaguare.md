@@ -1,6 +1,6 @@
 ---
 title: "Caçamba em Jaguaré SP | Padrão Caçamba"
-description: "Caçamba 4m³ em Jaguaré. Entrega em até 24h. Nota fiscal + CTR inclusos. CNPJ 44.538.708/0001-76. Desde 2004."
+description: "Caçamba 4m³ em Jaguaré. Entrega em até 24h. Nota fiscal + CTR inclusos. CNPJ 44.538.708/0001-76."
 url: "https://padraocacamba.com.br/jaguare"
 date_modified: 2026-11-16
 ---
@@ -55,6 +55,6 @@ Sim. CNPJ: 44.538.708/0001-76 — consultável na Receita Federal.
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
 padraocacamba.com.br

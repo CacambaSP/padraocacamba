@@ -37,6 +37,6 @@ Descarte irregular pode gerar multa e responsabilização do proprietário do im
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004 · +20 mil entregas
+Padrão Caçamba · CNPJ: 44.538.708/0001-76 · +20 mil entregas
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
 padraocacamba.com.br

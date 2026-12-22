@@ -49,4 +49,4 @@ Sim, até 3 dias em via pública conforme a Prefeitura de SP.
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76

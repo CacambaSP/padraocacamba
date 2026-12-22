@@ -1,13 +1,13 @@
 ---
 title: "Caçamba em Osasco SP | Padrão Caçamba"
-description: "Aluguel de caçamba 4m³ em Osasco. Entrega em até 24h. CNPJ 44.538.708/0001-76. Nota fiscal inclusa. MTR incluído. Desde 2004."
+description: "Aluguel de caçamba 4m³ em Osasco. Entrega em até 24h. CNPJ 44.538.708/0001-76. Nota fiscal inclusa. MTR incluído."
 url: "https://padraocacamba.com.br/osasco"
 date_modified: 2026-11-16
 ---
 
 # Caçamba em Osasco, SP
 
-Osasco é a cidade sede da Padrão Caçamba — operamos aqui desde 2004. Com mais de 700 mil habitantes e um dos maiores PIBs do estado, atendemos toda a cidade com preço especial de Grande SP.
+Osasco é a cidade sede da Padrão Caçamba. Com mais de 700 mil habitantes e um dos maiores PIBs do estado, atendemos toda a cidade com preço especial de Grande SP.
 
 ## Preço
 
@@ -41,5 +41,5 @@ Sim. CNPJ: 44.538.708/0001-76 — consultável na Receita Federal.
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76
 padraocacamba.com.br

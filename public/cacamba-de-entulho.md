@@ -74,6 +74,6 @@ Por caçamba, não por dia. O preço já inclui entrega, retirada, Nota Fiscal e
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
 padraocacamba.com.br

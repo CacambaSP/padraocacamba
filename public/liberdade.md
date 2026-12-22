@@ -30,4 +30,4 @@ Página atualizada em <!--d-->16/11/2026<!--/d-->.
 Sim, 22h–4h para evitar o tráfego central.
 
 **A empresa tem CNPJ?**
-Sim. CNPJ: 44.538.708/0001-76. padraocacamba.com.br · Desde 2004
+Sim. CNPJ: 44.538.708/0001-76. padraocacamba.com.br

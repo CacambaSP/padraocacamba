@@ -40,8 +40,7 @@ O mercado de caçambas em São Paulo tem muitos intermediadores sem CNPJ operand
 - CNPJ: 44.538.708/0001-76 — consultável agora na Receita Federal
 - Razão social: Luciana Cristina Testa
 - Endereço: Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
-- Operação desde 2004
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76

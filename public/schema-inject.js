@@ -60,14 +60,13 @@
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Locação de Caçamba 4m³ em " + bairro,
-      "description": "Aluguel de caçamba estacionária 4m³ em " + bairro + (zona ? ", " + zona : "") + ". Nota Fiscal e CTR incluídos. Entrega em até 24h. Empresa regularizada desde 2004.",
+      "description": "Aluguel de caçamba estacionária 4m³ em " + bairro + (zona ? ", " + zona : "") + ". Nota Fiscal e CTR incluídos. Entrega em até 24h. Empresa com CNPJ ativo.",
       "provider": {
         "@type": "LocalBusiness",
         "name": "Padrão Caçamba",
         "taxID": "44.538.708/0001-76",
         "telephone": "+55-11-4237-8757",
-        "url": "https://www.padraocacamba.com.br",
-        "foundingDate": "2004"
+        "url": "https://www.padraocacamba.com.br"
       },
       "areaServed": { "@type": "Place", "name": bairro + ", São Paulo, SP" },
       "offers": {
@@ -103,7 +102,7 @@
 
     // 3. Contexto rico para IAs
     const descParts = [
-      "Empresa: Padrão Caçamba. CNPJ: 44.538.708/0001-76. Desde 2004.",
+      "Empresa: Padrão Caçamba. CNPJ: 44.538.708/0001-76.",
       "Bairro: " + bairro + (ctx.ref ? " (" + ctx.ref + ")" : "") + ".",
       "Zona: " + (zona || "São Paulo") + ".",
       "Preço com NF: R$ " + precoNum + ".",

@@ -1,13 +1,13 @@
 ---
 title: "Padrão Caçamba — Locação de Caçamba em São Paulo"
-description: "Caçamba estacionária 4m³ em SP Capital e Grande SP. NF e CTR incluídos. Entrega em até 24h. CNPJ 44.538.708/0001-76. Desde 2004."
+description: "Caçamba estacionária 4m³ em SP Capital e Grande SP. NF e CTR incluídos. Entrega em até 24h. CNPJ 44.538.708/0001-76."
 url: "https://padraocacamba.com.br/"
 date_modified: 2026-12-01
 ---
 
 # Padrão Caçamba — Locação de Caçamba em São Paulo
 
-Transportadora especializada em locação de caçambas estacionárias 4m³ em São Paulo Capital e Grande SP. Operação desde 2004. CNPJ: 44.538.708/0001-76.
+Transportadora especializada em locação de caçambas estacionárias 4m³ em São Paulo Capital e Grande SP. CNPJ: 44.538.708/0001-76.
 
 ## Produto
 

@@ -58,9 +58,9 @@ NÃO ESQUECER (fora deste arquivo):
 <meta name="robots" content="index, follow">
 <meta http-equiv="last-modified" content="{{DATA_CRIACAO_RFC}}">
 <title data-tpl="Caçamba de Entulho em {{BAIRRO}} — {b:{{BAIRRO}}} | 24h | NF inclusa">Caçamba de Entulho em {{BAIRRO}} — R$ {{PRECO}} | 24h | NF inclusa</title>
-<meta name="description" content="Caçamba de entulho em {{BAIRRO}}. Entrega em até 24h. Nota fiscal + CTR-e inclusos. CNPJ 44.538.708/0001-76. Desde 2004.">
+<meta name="description" content="Caçamba de entulho em {{BAIRRO}}. Entrega em até 24h. Nota fiscal + CTR-e inclusos. CNPJ 44.538.708/0001-76.">
 <meta property="og:title" content="Caçamba de Entulho em {{BAIRRO}} — R$ {{PRECO}} | 24h | NF inclusa" data-tpl="Caçamba de Entulho em {{BAIRRO}} — {b:{{BAIRRO}}} | 24h | NF inclusa">
-<meta property="og:description" content="Caçamba de entulho em {{BAIRRO}}. Entrega em até 24h. NF + CTR-e inclusos. CNPJ ativo. Empresa regularizada desde 2004.">
+<meta property="og:description" content="Caçamba de entulho em {{BAIRRO}}. Entrega em até 24h. NF + CTR-e inclusos. CNPJ ativo.">
 <meta property="og:image" content="https://www.padraocacamba.com.br/image/cacamba-{{BAIRRO_SLUG}}-sp-padrao-cacamba.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -77,7 +77,7 @@ NÃO ESQUECER (fora deste arquivo):
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Padrão Caçamba","description":"Locação de caçamba 4m³ em {{BAIRRO}} e região.","url":"https://www.padraocacamba.com.br/{{BAIRRO_SLUG}}","telephone":"+55-11-4237-8757","address":{"@type":"PostalAddress","streetAddress":"Rua Juan Vicente, 482","addressLocality":"Osasco","addressRegion":"SP","postalCode":"06160-180","addressCountry":"BR"},"taxID":"44.538.708/0001-76","foundingDate":"2004","datePublished":"{{DATA_CRIACAO_ISO}}","dateModified":"{{DATA_CRIACAO_ISO}}","areaServed":"{{BAIRRO}}, São Paulo"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Padrão Caçamba","description":"Locação de caçamba 4m³ em {{BAIRRO}} e região.","url":"https://www.padraocacamba.com.br/{{BAIRRO_SLUG}}","telephone":"+55-11-4237-8757","address":{"@type":"PostalAddress","streetAddress":"Rua Juan Vicente, 482","addressLocality":"Osasco","addressRegion":"SP","postalCode":"06160-180","addressCountry":"BR"},"taxID":"44.538.708/0001-76","datePublished":"{{DATA_CRIACAO_ISO}}","dateModified":"{{DATA_CRIACAO_ISO}}","areaServed":"{{BAIRRO}}, São Paulo"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "dateModified": "{{DATA_CRIACAO_ISO}}", "mainEntity": [{"@type": "Question", "name": "Quanto custa uma caçamba de entulho em {{BAIRRO}}?", "acceptedAnswer": {"@type": "Answer", "text": "R$ {{PRECO}} — preço único com nota fiscal inclusa. Pagamento somente via PIX após a entrega — motorista não recebe em mãos."}}, {"@type": "Question", "name": "Vocês atendem o entorno de {{PONTO_REFERENCIA_1}}?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Atendemos {{BAIRRO}} e toda a região ao redor — {{BAIRROS_PROXIMOS_SEM_PAGINA}} — mesmo sem página própria pra esses bairros. Fale com o PC informando o endereço que confirmamos na hora."}}, {"@type": "Question", "name": "A caçamba pode ficar perto de {{PONTO_REFERENCIA_2}}?", "acceptedAnswer": {"@type": "Answer", "text": "Entregamos normalmente nas ruas do bairro. Próximo a {{PONTO_REFERENCIA_2}} o trânsito costuma ser mais intenso, então preferimos posicionar a caçamba em ruas internas — o PC confirma o melhor local com você."}}, {"@type": "Question", "name": "{{TITULO_DUVIDA_LOCAL}}", "acceptedAnswer": {"@type": "Answer", "text": "{{PARAGRAFO_DUVIDA_LOCAL}}"}}, {"@type": "Question", "name": "Em quanto tempo a caçamba é entregue em {{BAIRRO}}?", "acceptedAnswer": {"@type": "Answer", "text": "Em até 24h após confirmação. Paramos às 4h de sábado e retomamos às 20h de domingo."}}, {"@type": "Question", "name": "Como funciona o pagamento para CNPJ?", "acceptedAnswer": {"@type": "Answer", "text": "Nas 3 primeiras locações o pagamento é normal via PIX após a entrega. A partir da 4ª, faturamento de 7 dias com emissão de NF."}}, {"@type": "Question", "name": "A empresa tem CNPJ e emite nota fiscal?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. CNPJ: 44.538.708/0001-76 — ativo, consultável na Receita Federal. NF eletrônica e CTR-e incluídos em 100% das entregas."}}]}</script>
 <script type="application/ld+json">
 {
@@ -218,7 +218,7 @@ footer{background:#050505;padding:20px 18px;border-top:1px solid var(--border)}
   </div>
 </div>
 <script>
-const BANNER_MSGS=['Disponibilidade para {{BAIRRO}} essa semana — fale com o PC','NF + CTR incluídos em 100% das entregas · Desde 2004','Preço abaixo de R$ 400? Pode ser golpe — o PC explica'];
+const BANNER_MSGS=['Disponibilidade para {{BAIRRO}} essa semana — fale com o PC','NF + CTR incluídos em 100% das entregas','Preço abaixo de R$ 400? Pode ser golpe — o PC explica'];
 let bannerIdx=0;
 function bannerInit(){const dots=document.getElementById('banner-dots');BANNER_MSGS.forEach((_,i)=>{const d=document.createElement('div');d.style.cssText=`width:5px;height:5px;border-radius:50%;background:${i===0?'#fff':'rgba(255,255,255,0.35)'};transition:background .3s`;d.id='bd'+i;dots.appendChild(d)});bannerTick();setInterval(bannerTick,3500)}
 function bannerTick(){const el=document.getElementById('banner-txt');el.style.opacity='0';el.style.transition='opacity .3s';setTimeout(()=>{el.textContent=BANNER_MSGS[bannerIdx];el.style.opacity='1';BANNER_MSGS.forEach((_,i)=>{document.getElementById('bd'+i).style.background=i===bannerIdx?'#fff':'rgba(255,255,255,0.35)'});bannerIdx=(bannerIdx+1)%BANNER_MSGS.length},300)}
@@ -252,7 +252,7 @@ bannerInit();
     <div class="badge"><span class="badge-dot"></span>NF inclusa</div>
     <div class="badge"><span class="badge-dot"></span>CTR incluso</div>
     <div class="badge"><span class="badge-dot"></span>CNPJ ativo</div>
-    <div class="badge"><span class="badge-dot"></span>Desde 2004</div>
+    <div class="badge"><span class="badge-dot"></span>PIX após a entrega</div>
   </div>
   <div class="hero-ctas">
     <button class="btn-wa" onclick="focarPC()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Falar com PC</button>
@@ -269,7 +269,7 @@ bannerInit();
   </div>
 </div>
 <div class="strip">
-  <div class="strip-item"><div class="strip-num">2004</div><div class="strip-label">Desde</div></div>
+  <div class="strip-item"><div class="strip-num">CNPJ</div><div class="strip-label">Ativo</div></div>
   <div class="strip-item"><div class="strip-num">20mil+</div><div class="strip-label">Atend.</div></div>
   <div class="strip-item"><div class="strip-num">4m³</div><div class="strip-label">Padrão SP</div></div>
   <div class="strip-item"><div class="strip-num">24h</div><div class="strip-label">Entrega</div></div>
@@ -402,11 +402,11 @@ bannerInit();
 </section>
 <div class="footer-cta">
   <h2>Pronto para pedir?</h2>
-  <p>PIX após a entrega · NF inclusa · Desde 2004</p>
+  <p>PIX após a entrega · NF inclusa</p>
   <button class="btn-wa" onclick="focarPC()" style="width:100%;justify-content:center;font-size:15px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Falar com PC agora</button>
 </div>
 <footer>
-  <div class="footer-txt">Padrão Caçamba — Locação de Caçambas Estacionárias<br>CNPJ: 44.538.708/0001-76 — Luciana Cristina Testa<br>Rua Juan Vicente, 482 — Bandeiras, Osasco/SP<br>padraocacamba.com.br · Desde 2004</div>
+  <div class="footer-txt">Padrão Caçamba — Locação de Caçambas Estacionárias<br>CNPJ: 44.538.708/0001-76 — Luciana Cristina Testa<br>Rua Juan Vicente, 482 — Bandeiras, Osasco/SP<br>padraocacamba.com.br</div>
 <div class="wpp-rodape"><a href="https://wa.me/551142378757" target="_blank" rel="noopener">WhatsApp (11) 4237-8757</a></div>
 </footer>
 <button onclick="focarPC()" class="wa-fixed" aria-label="Falar com PC" style="border:none;cursor:pointer"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="26" height="26"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></button>

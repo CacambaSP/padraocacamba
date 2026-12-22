@@ -1,6 +1,6 @@
 ---
 title: "Locação de Caçamba em São Paulo | Padrão Caçamba"
-description: "Locação de caçamba 4m³ para obras, construtoras e condomínios em SP. NF por OS, CTR/MTR incluso, faturamento PJ a partir da 4ª locação. Desde 2004."
+description: "Locação de caçamba 4m³ para obras, construtoras e condomínios em SP. NF por OS, CTR/MTR incluso, faturamento PJ a partir da 4ª locação."
 url: "https://padraocacamba.com.br/locacao-de-cacamba"
 date_modified: 2026-08-17
 ---
@@ -37,6 +37,6 @@ Fale com o PC aqui no chat contando sobre a obra (endereço, frequência esperad
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
 padraocacamba.com.br

@@ -39,4 +39,4 @@ Sim. Carrão, Vila Prudente, Mooca, São Miguel e adjacentes. O PC confirma aten
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76

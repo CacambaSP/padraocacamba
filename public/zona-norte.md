@@ -40,4 +40,4 @@ Sim. Para bairros sem página dedicada, o PC confirma atendimento e preço na ho
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76

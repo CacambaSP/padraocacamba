@@ -1,6 +1,6 @@
 ---
 title: "Caçamba em Ermelino Matarazzo SP | Padrão Caçamba"
-description: "Aluguel de caçamba 4m³ em Ermelino Matarazzo. Entrega em até 24h. CNPJ 44.538.708/0001-76. Nota fiscal inclusa. CTR incluído. Desde 2004."
+description: "Aluguel de caçamba 4m³ em Ermelino Matarazzo. Entrega em até 24h. CNPJ 44.538.708/0001-76. Nota fiscal inclusa. CTR incluído."
 url: "https://padraocacamba.com.br/ermelino-matarazzo"
 date_modified: 2026-11-16
 ---
@@ -53,6 +53,6 @@ Sim. CNPJ: 44.538.708/0001-76 — consultável na Receita Federal.
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
 padraocacamba.com.br

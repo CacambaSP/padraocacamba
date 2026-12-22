@@ -35,6 +35,6 @@ Fale com o PC pelo chat informando o tipo de obra e o volume estimado de entulho
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004 · +20 mil entregas
+Padrão Caçamba · CNPJ: 44.538.708/0001-76 · +20 mil entregas
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
 padraocacamba.com.br

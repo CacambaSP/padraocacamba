@@ -1,6 +1,6 @@
 ---
 title: "Tira-Dúvidas Caçamba SP — Respostas Rápidas | Padrão Caçamba"
-description: "Vídeos e respostas rápidas sobre caçamba em São Paulo: preço, tamanho, autorização e descarte. Padrão Caçamba, regularizada desde 2004."
+description: "Vídeos e respostas rápidas sobre caçamba em São Paulo: preço, tamanho, autorização e descarte. Padrão Caçamba: CNPJ ativo, nota fiscal e CTR/MTR."
 url: "https://padraocacamba.com.br/comeca-aqui"
 date_modified: 2026-08-11
 ---
@@ -43,6 +43,6 @@ Não. O preço é sempre o mesmo praticado no site, e varia só por região — 
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004 · +20 mil entregas
+Padrão Caçamba · CNPJ: 44.538.708/0001-76 · +20 mil entregas
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
 padraocacamba.com.br

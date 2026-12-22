@@ -168,5 +168,5 @@ Uma caçamba regularizada tem custo operacional mínimo — transporte + aterro 
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP

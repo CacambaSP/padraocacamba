@@ -42,8 +42,7 @@ export default async function handler(req, res) {
         nome: "Padrão Caçamba",
         cnpj: "44.538.708/0001-76",
         telefone: "(11) 4237-8757",
-        site: "https://www.padraocacamba.com.br",
-        desde: 2004
+        site: "https://www.padraocacamba.com.br"
       },
       produto: {
         tipo: "Caçamba estacionária",

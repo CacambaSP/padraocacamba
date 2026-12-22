@@ -27,6 +27,6 @@ Não necessariamente a mais barata — mas o preço já inclui Nota Fiscal, CTR 
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
 padraocacamba.com.br

@@ -26,6 +26,6 @@ Nota Fiscal eletrônica e CTR-e (sistema AMLURB, válido para todo o município 
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · Desde 2004
+Padrão Caçamba · CNPJ: 44.538.708/0001-76
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
 padraocacamba.com.br
