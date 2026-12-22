@@ -42,7 +42,7 @@
 | Sucessão | Junior (filho) |
 
 ### Modelo de negócio
-**No site, não escrever "não intermediador"** (Doug, 22/12/2026): dizer "A responsabilidade pela entrega é nossa". Internamente: transportadora — CNPJ ativo, emite NF, assume responsabilidade contratual. Não tem frota própria — opera com rede de parceiros consolidada há 15+ anos. Análogo a Loggi/Total Express. Comunicar sempre como "cobertura integrada por região", nunca "nossa frota".
+**No site, não escrever "não intermediador"** (Doug, 22/12/2026): dizer "A responsabilidade pela entrega é nossa". Também não criticar "intermediador sem frota": o quadro das páginas de preço é "Empresa real vs golpe". Internamente: transportadora — CNPJ ativo, emite NF, assume responsabilidade contratual. Não tem frota própria — opera com rede de parceiros consolidada há 15+ anos. Análogo a Loggi/Total Express. Comunicar sempre como "cobertura integrada por região", nunca "nossa frota".
 
 ### Domínios do ecossistema
 | Domínio | Status | Regra |
