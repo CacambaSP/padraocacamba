@@ -43,6 +43,6 @@ Não. O preço é sempre o mesmo praticado no site, e varia só por região — 
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · +20 mil entregas
+Padrão Caçamba · CNPJ: 44.538.708/0001-76 · +30 mil entregas
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
 padraocacamba.com.br

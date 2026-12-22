@@ -1,6 +1,6 @@
 ---
 title: "Aluguel de Caçamba em SP — Preço com NF | Padrão Caçamba"
-description: "Aluguel de caçamba 4m³ em SP com NF e CTR/MTR inclusos. PIX só após a entrega, sem pegadinha. +20 mil entregas."
+description: "Aluguel de caçamba 4m³ em SP com NF e CTR/MTR inclusos. PIX só após a entrega, sem pegadinha. +30 mil entregas."
 url: "https://padraocacamba.com.br/aluguel-de-cacamba"
 date_modified: 2026-09-10
 ---
@@ -53,6 +53,6 @@ Em até 24 horas após a confirmação do pedido. Não fazemos entrega entre sá
 
 ## Empresa
 
-Padrão Caçamba · CNPJ: 44.538.708/0001-76 · +20 mil entregas
+Padrão Caçamba · CNPJ: 44.538.708/0001-76 · +30 mil entregas
 Rua Juan Vicente, 482 — Bandeiras, Osasco/SP
 padraocacamba.com.br

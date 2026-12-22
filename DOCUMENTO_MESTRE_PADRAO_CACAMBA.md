@@ -35,14 +35,14 @@
 | Email / PIX | cacambasp@gmail.com |
 | Site | padraocacamba.com.br (sempre servido em `www.` — o domínio sem www redireciona) |
 | Ano de início | **A confirmar pelo Doug. Não publicar ano no site.** Em 22/12/2026 saíram "Desde 2004" e "regularizada desde 2004" de todas as páginas, .md, llms, schema (`foundingDate`), chat e API: o CNPJ é de 2021. Texto aprovado: "Empresa com CNPJ ativo, nota fiscal e MTR em todas as entregas" (CTR na capital). Quando o ano for confirmado, pode entrar "No ramo de caçambas desde [ano]" |
-| Atendimentos | 20mil+ / 2.000+ NFs emitidas |
+| Atendimentos | 30mil+ (Doug, 22/12/2026) / 2.000+ NFs emitidas |
 | Produto | Caçamba estacionária 4m³ — **trabalhamos só com 4m³** (decisão do Doug em 23/11/2026; não oferecemos 3m³ nem 5m³) |
 | Operador digital | Doug (Douglas) — conduz o projeto digital, NÃO aparece no site (proteção jurídica) |
 | Rosto do site | Luciana (titular), Cláudia (cunhada/MEI), Sandra (sogra) |
 | Sucessão | Junior (filho) |
 
 ### Modelo de negócio
-Transportadora (não intermediador/agregador) — CNPJ ativo, emite NF, assume responsabilidade contratual. Não tem frota própria — opera com rede de parceiros consolidada há 15+ anos. Análogo a Loggi/Total Express. Comunicar sempre como "cobertura integrada por região", nunca "nossa frota".
+**No site, não escrever "não intermediador"** (Doug, 22/12/2026): dizer "A responsabilidade pela entrega é nossa". Internamente: transportadora — CNPJ ativo, emite NF, assume responsabilidade contratual. Não tem frota própria — opera com rede de parceiros consolidada há 15+ anos. Análogo a Loggi/Total Express. Comunicar sempre como "cobertura integrada por região", nunca "nossa frota".
 
 ### Domínios do ecossistema
 | Domínio | Status | Regra |
@@ -454,7 +454,7 @@ Leitura: no celular, quem não sai logo para no meio do artigo — só 3 de 8 (t
 | 2 | Geografia: SP capital + Grande SP + Litoral (fase 2) |
 | 3 | B2B + B2C com peso igual |
 | 4 | Posicionamento: confiança + transparência + cobertura ampla |
-| 5 | Modelo: transportadora especializada, não intermediador |
+| 5 | Modelo: a empresa responde pela entrega (sem dizer "não intermediador", 22/12/2026) |
 | 6 | Diferencial-chave: estratégia anti-golpe + educação |
 | 7 | cacambasp.com.br: NUNCA TOCAR — paraquedas reserva |
 | 8 | Especialização: só 4m³ — frase oficial "Trabalhamos só com 4m³" (Doug, 23/11/2026) |
